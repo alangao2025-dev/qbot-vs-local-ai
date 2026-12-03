@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>珠三角小企业主怎么选：阿里 Qoder QBot vs 本地部署 AI Bot｜模拟决策报告</title>
+<style>
+:root{--a:#ff6a00;--a-l:#fff3ea;--b:#1f6feb;--b-l:#eaf2ff;--ink:#1d2433;--mute:#5b6577;--line:#e3e7ee;--bg:#f6f7fb;--ok:#13864a;--warn:#b45309}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:16px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,#1d2433 0%,#2b3a55 100%);color:#fff;padding:56px 0 44px}
+header h1{margin:0 0 10px;font-size:30px;line-height:1.35}
+header p{margin:4px 0;color:#c9d2e3}
+.tag{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;margin-right:6px;background:rgba(255,255,255,.12);color:#fff}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;overflow-x:auto;white-space:nowrap;padding-top:10px;padding-bottom:10px}
+nav a{color:var(--mute);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--ink)}
+section{padding:40px 0 8px}
+h2{font-size:24px;margin:0 0 18px;padding-left:12px;border-left:5px solid var(--ink)}
+h3{font-size:19px;margin:22px 0 10px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-bottom:18px;box-shadow:0 1px 2px rgba(20,30,50,.04)}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:860px){.g2,.g3{grid-template-columns:1fr}header h1{font-size:24px}}
+.A{color:var(--a);font-weight:700}.B{color:var(--b);font-weight:700}
+.boxA{border-top:5px solid var(--a)}.boxB{border-top:5px solid var(--b)}
+.verdict{font-size:15px;border-radius:10px;padding:12px 14px;margin:12px 0}
+.vB{background:var(--b-l);border:1px solid #c7dafc}
+.vA{background:var(--a-l);border:1px solid #ffd3b3}
+.big{font-size:22px;font-weight:800;margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:#f0f3f8;font-weight:600}
+.tw{overflow-x:auto;border-radius:12px;border:1px solid var(--line);margin-bottom:18px}
+.tw table{border:none}
+.win-a{background:var(--a-l)}.win-b{background:var(--b-l)}
+.note{font-size:13.5px;color:var(--mute)}
+.assume{display:inline-block;font-size:12px;padding:0 6px;border-radius:4px;background:#fff7e0;color:var(--warn);border:1px solid #f3d9a4;margin-left:4px}
+blockquote{margin:12px 0;padding:12px 16px;background:#fafbfd;border-left:4px solid #c2c9d6;border-radius:6px}
+blockquote .tr{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+ul{padding-left:22px;margin:8px 0}li{margin:4px 0}
+.persona-h{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.avatar{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;flex:none}
+.bar{height:20px;border-radius:4px;display:inline-block;vertical-align:middle}
+.barrow{display:grid;grid-template-columns:190px 1fr 150px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+@media(max-width:600px){.barrow{grid-template-columns:1fr}}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:600}
+.pB{background:var(--b);color:#fff}.pA{background:var(--a);color:#fff}.pG{background:#6b7280;color:#fff}
+.kpi{text-align:center}
+.kpi .n{font-size:30px;font-weight:800}
+footer{padding:36px 0 60px;color:var(--mute);font-size:13.5px}
+a{color:var(--b)}
+.src li{word-break:break-all}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+  <span class="tag">模拟决策研究</span><span class="tag">2026-12-03</span><span class="tag">珠三角 · 营收 2000 万以下</span>
+  <h1>珠三角小企业主怎么选？<br>阿里 Qoder QBot vs 小 IT 公司的本地部署 AI Bot</h1>
+  <p>方法：1 个子代理联网调研 QBot（12 月 2 日发布），3 个子代理分别扮演 3 类典型企业主独立做采购决策，主代理汇总。</p>
+  <p>说明：本地 Bot 的价格、性能都是<b>假设</b>；QBot 的信息全部来自发布后两天内的官方文档和媒体报道。</p>
+</div>
+</header>
+
+<nav><div class="wrap">
+  <a href="#tldr">一句话结论</a><a href="#products">两款产品</a><a href="#personas">三位老板</a><a href="#matrix">维度对比</a><a href="#tco">3 年成本</a><a href="#insight">规律与洞察</a><a href="#advice">给双方的建议</a><a href="#risk">局限</a><a href="#src">来源</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="tldr">
+<h2>一句话结论</h2>
+<div class="card">
+  <p class="big">三位老板里，两位选本地部署（B），一位选 QBot（A）。决定选择的是<span style="text-decoration:underline">数据敏感度</span>和<span style="text-decoration:underline">最痛的痛点是什么</span>，价格反而排在后面。</p>
+  <ul>
+    <li><b>手上有客户机密、历史文件特别多的</b>（工厂有 NDA 图纸，代账公司有客户账簿和身份证）：选 <span class="B">B</span>。他们最需要的是在十几万份旧文件里找到东西，而且数据不能出公司。</li>
+    <li><b>数据本来就半公开、主要是写东西和上网查资料的</b>（跨境电商）：选 <span class="A">A</span>。按月付、随时能停、云端模型写英文更好。</li>
+    <li>三个人有一个共同点：<b>谁都不肯直接拍板</b>。B 要先拿真实文件做试点，过了验收再分期付款；A 只肯小范围试用，不碰敏感资料。</li>
+  </ul>
+  <div class="grid g3" style="margin-top:14px">
+    <div class="card kpi boxB"><div class="n B">2 / 3</div>主选本地部署 B<div class="note">（都要先试点再付款）</div></div>
+    <div class="card kpi boxA"><div class="n A">1 / 3</div>主选 QBot A<div class="note">（3 个账号试 1 个月）</div></div>
+    <div class="card kpi"><div class="n">3 / 3</div>都要“先试、分期、留尾款”<div class="note">没有人会一次性全款</div></div>
+  </div>
+</div>
+</section>
+
+<section id="products">
+<h2>两款产品是什么</h2>
+<div class="grid g2">
+  <div class="card boxA">
+    <h3 class="A" style="margin-top:0">A · 阿里云 Qoder QBot</h3>
+    <p class="note">2026-12-02 在阿里云大会上发布，由 Qoder 产品线总裁丁宇发布</p>
+    <ul>
+      <li><b>是什么</b>：Qoder 桌面端里的一个功能，官方叫“7×24 在线、自主完成任务的 AI 团队”。一个主 Bot 派活，多个子 Bot 分工执行，自带云电脑。</li>
+      <li><b>能做什么</b>：拆解任务、调用工具、浏览网页、跑程序、定时跟进、跨会话记住上下文；经授权可以在本机电脑上执行任务。</li>
+      <li><b>部署方式</b>：只有云端 SaaS，<b>没查到私有化部署</b>，数据地域也没查到；企业版默认关闭 QBot。</li>
+      <li><b>价格</b>：扣 Qoder 账号的 Credits。中国版每月：专业版 59 元，高级版 169 元，旗舰版 559 元。云电脑启用后一直扣费，日单价没公开。</li>
+      <li><b>文件和知识库</b>：可以加附件，云电脑有 30GB 存储；附件上限和检索方式<b>没查到</b>。连续 30 天不用，云电脑会被释放，文件无法恢复。</li>
+      <li><b>渠道</b>：没查到能接微信、钉钉、飞书；连接器只有官方市场里的部分，例如 GitHub、邮箱。</li>
+      <li><b>底层模型</b>：官方只说是自动路由，没公布具体模型。</li>
+    </ul>
+    <p class="note">注意：QBot 出自 AI 编程平台，不是钉钉或微信里的办公机器人；钉钉代答属于另一个产品 QoderWake。</p>
+  </div>
+  <div class="card boxB">
+    <h3 class="B" style="margin-top:0">B · 本地小 IT 公司的 AI Bot</h3>
+    <p class="note">10 人左右的本地供应商。下面的参数是本研究设定的<b>假设</b></p>
+    <ul>
+      <li><b>主要区别 1：本地部署</b>。装在公司内的一台 GPU 工作站或服务器上，数据不出公司。</li>
+      <li><b>主要区别 2：大量文件的全文语义检索</b>。几万到几十万份 Word、Excel、PDF、扫描件、聊天记录导出可以一次建好索引，用自然语言提问，回答会引用原文。</li>
+      <li><b>价格</b><span class="assume">假设</span>：一次性 3–6 万元（含硬件、授权、上门实施），之后每年维护 6000–10000 元。</li>
+      <li><b>模型</b><span class="assume">假设</span>：本地模型比云端大模型弱；可以选配国产云端 API，处理不敏感的任务。</li>
+      <li><b>风险</b>：供应商规模小，可能跑路、售后跟不上；公司要自己管机器、备份和防勒索病毒。</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<section id="personas">
+<h2>三位老板的决策</h2>
+
+<div class="card">
+  <div class="persona-h"><div class="avatar" style="background:#eaf2ff">🏭</div>
+    <div><h3 style="margin:0">梁生 · 东莞长安 五金/电子配件 OEM 厂</h3>
+    <div class="note">营收约 1500 万 · 80 人 · 没有专职 IT · 15–20 万份文件（图纸、BOM、报价、质检、8D、ISO）· 海外品牌客户签了 NDA</div></div></div>
+  <div class="verdict vB"><span class="pill pB">选 B</span> 先用 2000 份真实文件试点，验收后按 30/40/30 分期付款。A 不用在公司业务上，老板个人开 59 元专业版，只做不涉密的事。</div>
+  <div class="grid g2">
+    <div>
+      <b>三条核心原因</b>
+      <ol>
+        <li><b>客户保密一票否决</b>：海外客户审厂时专门问过“图纸有没有上传到第三方云”。A 撤销授权后，云端副本仍会保留。</li>
+        <li><b>最痛的是翻旧账</b>：旧图纸版本、历史报价、8D 记录。正好是 B 的全文检索能解决的；A 的“多 Bot 跑腿”在厂里用处不大。</li>
+        <li><b>账算得过来</b>：B 三年约 4.9–9.7 万，约为年净利的 5–8%。工程、业务、品质每人每周省 2 小时，一年约省 6–8 万人工（估算）。</li>
+      </ol>
+    </div>
+    <div>
+      <b>什么情况会改主意</b>
+      <ul>
+        <li>改选 A：QBot 支持私有化或 VPC、公布数据地域、能接钉钉或微信、费用可以预测。</li>
+        <li>放弃 B：试点命中率低于 80%，或者供应商不肯托管源码、不肯签 NDA、不让见老客户。</li>
+      </ul>
+      <b>对 B 的砍价目标</b>：4.5 万以内（含首年维护），之后维护费每年不超过 6000 元；品牌工作站单独开票；软件永久授权、不加时间锁；默认禁止远程登录。
+    </div>
+  </div>
+  <blockquote>“啲图纸系客人嘅命根嚟㗎，传上云出咗事，我赔唔起，张单仲要冇埋。”<span class="tr">（这些图纸是客户的命根，传到云上出了事我赔不起，订单还会丢。）</span></blockquote>
+  <blockquote>“先拎我两千份真文件试一个月，搵得到就畀钱，搵唔到就唔好同我讲咁多 PPT。”<span class="tr">（先拿我两千份真文件试一个月，找得到就给钱，找不到就别跟我讲那么多 PPT。）</span></blockquote>
+</div>
+
+<div class="card">
+  <div class="persona-h"><div class="avatar" style="background:#fff3ea">📦</div>
+    <div><h3 style="margin:0">陈老板 · 深圳龙华 跨境电商 + 外贸</h3>
+    <div class="note">营收约 800 万 · 15 人（平均 27 岁）· 亚马逊、Shopify、阿里国际站 · 2–3 万份供应商资料散在 NAS、各人电脑和微信里</div></div></div>
+  <div class="verdict vA"><span class="pill pA">先上 A</span> 3 个账号试用 1 个月。B 先观望，但要求对方用公司 3000 份真实文件做免费的现场测试。</div>
+  <div class="grid g2">
+    <div>
+      <b>三条核心原因</b>
+      <ol>
+        <li><b>痛点对得上 A</b>：最痛的是 listing、询盘回复、竞品调研，都是“写东西”和“上网查”，正好是云端大模型加云电脑擅长的。找资料只排第三。</li>
+        <li><b>试错成本低</b>：A 按月付，随时能停，12 月 17 日前订阅用户还送 1000 Credits。B 要先拿出 3–6 万，对净利七八十万的公司不是小数。</li>
+        <li><b>数据本来就半公开</b>：商品信息都挂在网上。定三条规矩就够了：底价不上传、客户名单不上传、店铺后台不在云电脑里登录。</li>
+      </ol>
+    </div>
+    <div>
+      <b>什么情况会改主意</b>
+      <ul>
+        <li>加上 B：一个月内因为找不到资料丢单或赔钱 2 次以上，或者大客户要求资料不能上云，同时 B 的现场测试达标。</li>
+        <li>放弃 A：每月实际花费超过 1500 元、省下的人工太少，或者计费、存储规则变得不利。</li>
+      </ul>
+      <b>担心的地方</b>：每个使用者都要一个阿里云主账号，员工离职交接麻烦；云电脑休眠时也在扣费；用云电脑登录亚马逊后台可能触发店铺关联风控（这是凭经验推断）。
+    </div>
+  </div>
+  <blockquote>“试就试咯，几十蚊一个月，唔得就停咗佢。但系一开口就要我俾五六万买部机返嚟摆住？我要睇住先。”<span class="tr">（试就试，几十块一个月，不行就停。一开口就要五六万买台机器回来摆着？我得先看看。）</span></blockquote>
+  <blockquote>“小公司做的东西不是不行，但你得先拿我自己的文件当场搜给我看。搜得准我就买，搜不准，人情归人情、生意归生意。”</blockquote>
+</div>
+
+<div class="card">
+  <div class="persona-h"><div class="avatar" style="background:#eaf2ff">🧾</div>
+    <div><h3 style="margin:0">梁老板 · 佛山禅城 代理记账 / 财税咨询</h3>
+    <div class="note">营收约 500 万 · 25 人 · 服务 600 家客户 · NAS 里十几万份文件，另有两个房间的纸质档案 · 手上有客户的账簿、发票、身份证、银行流水</div></div></div>
+  <div class="verdict vB"><span class="pill pB">选 B</span> 先试点 1 个月，验收后按 3-4-3 分期付款。A 公司层面暂不采购；老板个人开 59 元版写文案、查公开政策，不碰客户资料。</div>
+  <div class="grid g2">
+    <div>
+      <b>三条核心原因</b>
+      <ol>
+        <li><b>客户数据不敢上云</b>：数据放在哪都说不清，就没法向客户交代；连阿里自己都对企业用户默认关闭 QBot。</li>
+        <li><b>最痛的是找资料和交接</b>：会计一年走三四个，客户历史上的处理口径没人记得。云电脑 30 天不用就清空，当不了档案库。</li>
+        <li><b>A 便宜但用不上</b>：用 A 处理客户资料要先脱敏，脱敏的人工一年上万元。B 三年 5.8–11.7 万，按对折效率估算 2–3 年回本。</li>
+      </ol>
+    </div>
+    <div>
+      <b>什么情况会改主意</b>
+      <ul>
+        <li>改选 A：明确了境内机房和企业数据处理协议，知识库能力打通，同行里有 2 家以上用了半年没出事。</li>
+        <li>放弃 B：用 2 万份样本测试，命中率不到 80%，或者手机拍的扫描件 OCR 认不出来。</li>
+      </ul>
+      <b>对 B 的要求</b>：按“客户 / 会计”分权限并保留审计日志；征期内 4 小时响应、24 小时上门；签保密协议并约定违约金；每天自动备份，还要演示一次恢复。
+    </div>
+  </div>
+  <blockquote>“啲客户嘅身份证、银行流水，你同我讲放上云？放喺边度都讲唔清楚，我点同客户交代啊？”<span class="tr">（客户的身份证、银行流水，你叫我放上云？放在哪都说不清，我怎么跟客户交代？）</span></blockquote>
+  <blockquote>“小公司唔紧要，我惯咗同小公司做嘢。但系合同要写清楚，你走咗，我部机都要识得自己行。”<span class="tr">（小公司没关系，我习惯跟小公司打交道。但合同要写清楚，你走了，我的机器也得能自己跑。）</span></blockquote>
+</div>
+</section>
+
+<section id="matrix">
+<h2>按维度对比（三位老板的综合判断）</h2>
+<div class="tw"><table>
+<tr><th style="width:18%">维度</th><th style="width:33%"><span class="A">A · QBot</span></th><th style="width:33%"><span class="B">B · 本地 Bot</span></th><th>谁占优</th></tr>
+<tr><td>数据安全 / 客户保密</td><td>纯云端，没查到数据地域和私有化部署；撤销授权后云端副本仍保留</td><td class="win-b">数据不出公司；风险变成自己管机器、防勒索、管住供应商远程登录</td><td><span class="B">B</span>（前提是管控到位）</td></tr>
+<tr><td>3 年现金成本</td><td class="win-a">约 0.2–6.7 万，按人数和用量；按月付，随时能停</td><td>约 4.9–11.7 万<span class="assume">假设</span>，大部分要先付</td><td><span class="A">A</span></td></tr>
+<tr><td>成本能不能算清</td><td>云电脑休眠也扣费，单价没公开；存储“限时免费”</td><td class="win-b">一次性费用加固定年费，比较好算</td><td><span class="B">B</span></td></tr>
+<tr><td>大量历史文件检索</td><td>附件上限和检索方式都没公开，30GB 云电脑装不下十几万份文件</td><td class="win-b">核心卖点：几十万份文件建索引，回答引用原文（需要试点验证）</td><td><span class="B">B</span></td></tr>
+<tr><td>写文案、英文、上网调研</td><td class="win-a">云端大模型强，云电脑能浏览网页、定时跟进</td><td>本地模型较弱<span class="assume">假设</span>，要另外接云 API</td><td><span class="A">A</span></td></tr>
+<tr><td>上手难度</td><td class="win-a">号称零门槛、零部署；但界面和概念偏程序员</td><td>员工只需要一个搜索框；前期整理文件、OCR、设权限比较重</td><td>部署 <span class="A">A</span> / 日常使用 <span class="B">B</span></td></tr>
+<tr><td>供应商可靠性</td><td class="win-a">大厂不会跑路，但产品刚发布，规则会变，小客户没有话语权</td><td>能上门、讲粤语、可以谈；但可能跑路，售后看人</td><td><span class="A">A</span>（公司稳）/ <span class="B">B</span>（人好找）</td></tr>
+<tr><td>微信、钉钉、金蝶、用友</td><td>没查到支持</td><td>没有现成对接，可以把导出文件定时放进索引、直接挂 NAS</td><td>都弱，<span class="B">B</span> 略好</td></tr>
+<tr><td>多人账号管理</td><td>每人要一个阿里云主账号，子账号不能用付费功能</td><td class="win-b">本地账号，可以按部门或客户分权限</td><td><span class="B">B</span></td></tr>
+</table></div>
+</section>
+
+<section id="tco">
+<h2>3 年总拥有成本（三位老板各自估算）</h2>
+<div class="card">
+<p class="note">B 的数字全部按假设价格计算，三位老板各自加了电费、UPS、纸质档案扫描、云 API 等费用。A 的数字按公开价、年付 9 折计算，<b>没算云电脑休眠扣费</b>（单价未公开），所以 A 的实际花费可能更高。</p>
+<div id="bars"></div>
+<p class="note" style="margin-top:14px">回本逻辑：B 不靠“用 AI 干活”回本，靠“少花时间找资料、少用错图纸版本、员工交接更顺”。工厂估计每年省 6–8 万人工，代账公司打对折后每年约省 2.5 万。这些都是老板自己估的，要靠试点验证。</p>
+</div>
+</section>
+
+<section id="insight">
+<h2>规律与洞察</h2>
+<div class="grid g2">
+  <div class="card"><h3 style="margin-top:0">1. 决定选择的是两个问题</h3>
+    <p>① 我的数据<b>能不能出公司</b>？② 我最痛的是“<b>找旧东西</b>”还是“<b>做新东西</b>”？</p>
+    <ul><li>数据不能出公司，最痛的是找旧东西：选 B（工厂、代账、律所、设计院、医疗器械经销等）</li>
+    <li>数据能出公司，最痛的是做新东西：选 A（跨境电商、内容营销、贸易）</li></ul>
+  </div>
+  <div class="card"><h3 style="margin-top:0">2. 价格是第二位的</h3>
+    <p>B 三年贵 3–10 倍，选 B 的两位老板照样选了它，因为 A 的便宜解决不了他们的核心问题。跨境电商老板选 A，也是因为 A 对得上他的痛点，“便宜、能随时停”只是让他更快下决心。</p>
+  </div>
+  <div class="card"><h3 style="margin-top:0">3. 小供应商靠合同建立信任</h3>
+    <p>三位老板对 B 提的条件几乎一样：<b>先拿真实文件试点</b>、<b>分期付款</b>（30/40/30 左右）、<b>硬件单独开票</b>、<b>永久授权</b>、<b>数据能导出、源码托管</b>、<b>签保密协议、默认禁止远程登录</b>、<b>约定响应时间</b>。珠三角老板“重关系”，但不等于不设防。</p>
+  </div>
+  <div class="card"><h3 style="margin-top:0">4. QBot 的定位和这些小企业有错位</h3>
+    <p>QBot 从编程平台出来，卖点是“多 Bot 自主协作加云电脑”。小企业主日常沟通都在微信上，QBot 进不了微信；他们的资产是历史文件，QBot 的检索能力没公开；他们要的是能预测的账单，QBot 的云电脑会持续扣费。三位老板都觉得 A “便宜，但跟我的工作流对不上”。</p>
+  </div>
+  <div class="card"><h3 style="margin-top:0">5. 最常见的结局是 A 和 B 一起用</h3>
+    <p>选 B 的两位老板也都打算自己掏 59 元试 A，用来写文案、查公开政策。选 A 的老板则要求 B 先做免费测试，留作后手。实际情况更像<b>敏感数据和检索放本地，泛用的写作和调研放云端</b>，B 的“选配云 API”也说明了这一点。</p>
+  </div>
+  <div class="card"><h3 style="margin-top:0">6. 三位老板都没信任何一方的宣传</h3>
+    <p>A 刚发布两天，网上基本是通稿。B 的 OCR 准确率和检索命中率都只是宣传。三位老板都给了量化的验收标准：<b>用 50 道真实问题测试，命中并正确引用原文的比例不低于 80%</b>。</p>
+  </div>
+</div>
+</section>
+
+<section id="advice">
+<h2>给双方的建议</h2>
+<div class="grid g2">
+  <div class="card boxB"><h3 class="B" style="margin-top:0">给小 IT 公司（B 方）</h3>
+    <ul>
+      <li><b>主打这些行业</b>：制造业（NDA 图纸）、代账和财税、律所、建筑设计、医疗和检测等“文件多、不能上云”的行业；跨境电商、内容类企业不要硬推。</li>
+      <li><b>把试点做成标准产品</b>：“带你 2000 份文件来，1 周出结果，不收费或收 3000 元并可抵扣”，再附一份验收报告模板。</li>
+      <li><b>提前打消“怕跑路”的顾虑</b>：硬件用品牌机并单独开票、授权永久有效、数据用开放格式、源码交第三方托管，把这些直接写进标准合同。</li>
+      <li><b>补上安全和运维短板</b>：按部门或客户分权限、审计日志、默认禁止远程登录、每天自动备份加防勒索，并演示一次恢复。</li>
+      <li><b>做好难处理的文件</b>：手机拍的扫描件、微信聊天导出、DWG 图纸的标题栏、显示 Rev 版本并优先给出最新版。</li>
+      <li><b>报价往 4–4.5 万靠</b>：三位老板的心理价位都在假设区间的中下段；年维护费不超过 6000 元比较容易接受。</li>
+      <li><b>做“本地加云”混合方案</b>：本地负责检索和敏感数据，按白名单调云 API 写东西，回应“本地模型弱”的顾虑。</li>
+    </ul>
+  </div>
+  <div class="card boxA"><h3 class="A" style="margin-top:0">如果阿里想拿下这类客户（A 方）</h3>
+    <ul>
+      <li>公开云电脑休眠时每天扣多少，提供可以封顶的月账单。</li>
+      <li>公布数据存储地域，出企业数据处理协议，提供 QBot 的 VPC 或专属部署方案。</li>
+      <li>公布附件和知识库的上限，与 QMind 打通，支持大批量文件检索。</li>
+      <li>接入钉钉、企业微信，支持在一个付费账号下给员工分子账号。</li>
+      <li>放宽“30 天不用就删除、不可恢复”的规则，或者删除前多次提醒并提供导出。</li>
+    </ul>
+    <p class="note">三位老板“改选 A”的条件，基本都在这张清单上。</p>
+  </div>
+</div>
+</section>
+
+<section id="risk">
+<h2>局限与说明</h2>
+<div class="card">
+  <ul>
+    <li>这是 <b>AI 扮演的模拟</b>，不是真实问卷或访谈。三类企业是挑出来的典型，结果不代表整个珠三角小企业的比例。</li>
+    <li>B 的价格、性能、售后全部是<b>假设</b>。实际报价变了，结论可能也会变（比如 B 降到 1 万以内，跨境电商老板也可能会买）。</li>
+    <li>QBot 的信息来自发布后两天内的官方文档和媒体稿。计费细则和限免活动官方说明以后可能调整。</li>
+    <li>回本测算里的工时、效率折扣、电费都是模拟老板自己估的。</li>
+  </ul>
+</div>
+<details><summary>三位老板共同的 B 方合同条款清单（可以直接用）</summary>
+<ol>
+  <li>先用真实文件做 2–4 周试点，试点费不超过 3000 元并可抵扣；验收标准写进合同（50 道真实问题，命中率不低于 80%）</li>
+  <li>分期付款：签约 30%，上线验收 40%，稳定运行 3 个月后付 30%</li>
+  <li>硬件单独开票，用品牌机，按市场价加价不超过 10%，有原厂保修</li>
+  <li>软件永久授权，不加时间锁</li>
+  <li>交付管理员账号、部署文档、安装包和模型文件；源码交第三方托管</li>
+  <li>索引和数据能导出成开放格式</li>
+  <li>签保密协议并约定违约金；默认禁止远程登录，临时开通要审批并留日志</li>
+  <li>按部门或客户分权限，保留查询审计日志，离职员工账号当天停用</li>
+  <li>4 小时内响应，24–48 小时内上门；故障响应超时扣维护费</li>
+  <li>每天自动备份，离线盘轮换，交付时演示一次恢复</li>
+  <li>年维护费锁定在 6000 元以内，涨价每年不超过 5–10%</li>
+</ol></details>
+</section>
+
+<section id="src">
+<h2>QBot 信息来源</h2>
+<div class="card src"><ul>
+<li>Qoder 官方文档：https://docs.qoder.cn/qoder/qbot ；https://docs.qoder.com/qoder/qbot</li>
+<li>云电脑与数据保留：https://docs.qoder.cn/qoder/qbot-cloud-computer ；https://docs.qoder.cn/qoder/qbot-cloud-retention</li>
+<li>任务说明：https://docs.qoder.cn/qoder/qbot-tasks</li>
+<li>上线活动：https://docs.qoder.com/zh/events/qbot</li>
+<li>账号与订阅（中国版）：https://docs.qoder.cn/product-overview/account-and-subscription.md</li>
+<li>定价（国际版）：https://docs.qoder.com/account/pricing.md</li>
+<li>VPC 版：https://docs.qoder.cn/getting-started/qoder-cn-vpc.md</li>
+<li>云端数据：https://docs.qoder.cn/qoder/clouddata</li>
+<li>隐私政策：https://docs.qoder.cn/support/service-agreement-and-privacy-policy.md ；https://qoder.com/privacy-policy</li>
+<li>IT 之家：https://www.ithome.com/1/035/475.htm</li>
+<li>新浪财经：https://finance.sina.com.cn/roll/2026-12-02/doc-inkatexn9434781.shtml</li>
+<li>央广网：https://tech.cnr.cn/techgd/20261202/t20261202_527889835.shtml</li>
+<li>凤凰科技：https://tech.ifeng.com/c/8yWkuTSHyVb</li>
+<li>网易：https://www.163.com/tech/article/LD51DHJ400098IEO.html ；https://www.163.com/dy/article/LD5SVE550511ABV6.html ；https://www.163.com/dy/article/LD5UJICV05198NMR.html</li>
+<li>AI 工具集：https://ai-bot.cn/qoder-qbot/</li>
+<li>CSDN：https://blog.csdn.net/AITOP100/article/details/171773057</li>
+<li>B 站实测：https://www.bilibili.com/video/BV13a1CzgEEW/</li>
+</ul></div>
+</section>
+
+</main>
+<footer><div class="wrap">报告生成日期：2026-12-03 ｜ 方法：多智能体模拟（1 个调研子代理加 3 个企业主扮演子代理） ｜ 仅供参考，不构成采购建议。</div></footer>
+
+<script>
+const rows=[
+ {n:"🏭 东莞工厂 · A",lo:0.55,hi:2.5,c:"var(--a)"},
+ {n:"🏭 东莞工厂 · B",lo:4.9,hi:9.7,c:"var(--b)"},
+ {n:"📦 深圳跨境 · A",lo:1.1,hi:6.7,c:"var(--a)"},
+ {n:"📦 深圳跨境 · B",lo:5.6,hi:10,c:"var(--b)"},
+ {n:"🧾 佛山代账 · A",lo:0.2,hi:3.6,c:"var(--a)"},
+ {n:"🧾 佛山代账 · B",lo:5.8,hi:11.7,c:"var(--b)"}];
+const max=12,el=document.getElementById('bars');
+rows.forEach(r=>{const d=document.createElement('div');d.className='barrow';
+d.innerHTML=`<div>${r.n}</div><div style="position:relative;height:20px;background:#f0f3f8;border-radius:4px">
+<span class="bar" style="position:absolute;left:${r.lo/max*100}%;width:${(r.hi-r.lo)/max*100}%;background:${r.c};opacity:.85"></span></div>
+<div><b>${r.lo}–${r.hi} 万元</b></div>`;el.appendChild(d)});
+</script>
+</body>
+</html>
